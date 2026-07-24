@@ -7,11 +7,11 @@ import MobileMenu from "../commonComponents/MobileMenu";
 
 
 // ------Employer Components------
-import AdminTabSwitcher from "../EmployerComponents/AdminTabSwitcher";
-import StatCard from "../EmployerComponents/StatCard";
-import JobTable from "../EmployerComponents/JobTable";
-import JobForm from "../EmployerComponents/JobForm";
-import ApplicantsTable from "../EmployerComponents/ApplicantsTable";
+import AdminTabSwitcher from "../employerComponents/AdminTabSwitcher";
+import StatCard from "../employerComponents/StatCard";
+import JobTable from "../employerComponents/JobTable";
+import JobForm from "../employerComponents/JobForm";
+import ApplicantsTable from "../employerComponents/ApplicantsTable";
 
 // ---------- Dummy data---------
 const INITIAL_JOBS = [
